@@ -53,7 +53,7 @@ Proyecto para registrar alumnos, editar calificaciones y calcular promedios desd
 
 ¿Tienes una oportunidad o una idea para desarrollar? Me interesa colaborar con personas que disfruten construir y compartir lo que saben.
 
-**[Facebook ↗](https://www.facebook.com/profile.php?id=61576752257442)** · **[X ↗](https://x.com/MoissGalvan5/media)**
+**[Facebook ↗](https://www.facebook.com/profile.php?id=61597282645494)** · **[X ↗](https://x.com/MoissGalvan5/media)**
 
 ---
 
